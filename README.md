@@ -1,7 +1,7 @@
 # Archive To Open (ColorOS 17 Global)
 
 
-> Please give the [upstream repo](https://github.com/Xposed-Modules-Repo/com.rikumi.colorosmod) a Star！
+> Please give the [upstream repo](https://github.com/Xposed-Modules-Repo/com.rikumi.colorosmod) a Sta！
 
 A Xposed module that turns the App info page's new *Archive* button back into *Open* (with the icon).
 
